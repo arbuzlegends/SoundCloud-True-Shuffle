@@ -1,0 +1,11 @@
+{
+  "name": "soundcloud-true-shuffle-native",
+  "version": "7.0.0",
+  "description": "True full-collection Fisher-Yates shuffle integrated directly into SoundCloud's native UI and queue.",
+  "type": "module",
+  "scripts": {
+    "check": "node --check \"SC Trueshuffle.user.js\"",
+    "test": "node --check \"SC Trueshuffle.user.js\" && node tests/native-shuffle.test.mjs"
+  },
+  "license": "MIT"
+}
